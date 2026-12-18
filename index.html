@@ -56,8 +56,11 @@ h1{font-size:2.3rem;line-height:1.12;margin:16px 0 14px;letter-spacing:-.02em}
 .note{font-size:.85rem;color:#94a3b8}
 
 /* Telefon s ukázkou */
-.phone{position:relative;z-index:2;color:#e2e8f0;width:300px;max-width:100%;margin:0 auto 40px;background:#121619;border-radius:36px;border:8px solid #0b1220;box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden;display:flex;flex-direction:column;font-size:16px}
-.ps{display:flex;justify-content:space-between;font-size:10px;color:#94a3b8;padding:8px 14px 2px;direction:ltr}
+.phone{position:relative;z-index:2;width:276px;max-width:100%;aspect-ratio:9/19;margin:0 auto 48px;border-radius:44px;background:#0b0f14;border:1.5px solid rgba(255,255,255,.45);box-shadow:0 0 0 6px rgba(147,197,253,.08),0 0 40px rgba(147,197,253,.35),0 0 90px rgba(59,130,246,.35),0 30px 70px rgba(0,0,0,.45);font-size:16px}
+.pscr{position:absolute;inset:9px;border-radius:36px;background:#121619;color:#e2e8f0;overflow:hidden;display:flex;flex-direction:column}
+.pcam{position:absolute;top:10px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#05070a;box-shadow:inset 0 0 0 2px #1f2937;z-index:3}
+.phome{position:absolute;bottom:6px;left:50%;width:90px;height:4px;margin-left:-45px;border-radius:2px;background:rgba(255,255,255,.35)}
+.ps{display:flex;justify-content:space-between;font-size:10px;color:#94a3b8;padding:10px 22px 2px;direction:ltr}
 .ptop{display:flex;align-items:center;gap:8px;padding:6px 12px 8px;font-weight:700;font-size:14px}
 .ptop img{width:26px;height:26px;border-radius:8px}
 .pst{margin:0 12px;border-radius:14px;padding:10px 12px;color:#fff;background:linear-gradient(135deg,#1e40af,#1e3a8a);display:flex;align-items:center;gap:8px}
@@ -66,8 +69,8 @@ h1{font-size:2.3rem;line-height:1.12;margin:16px 0 14px;letter-spacing:-.02em}
 .wave i:nth-child(2){animation-delay:.15s}.wave i:nth-child(3){animation-delay:.3s}.wave i:nth-child(4){animation-delay:.45s}.wave i:nth-child(5){animation-delay:.6s}
 @keyframes w{50%{transform:scaleY(.4)}}
 @media (prefers-reduced-motion:reduce){.wave i{animation:none}}
-.chat{padding:12px;display:flex;flex-direction:column;gap:8px}
-.pbar{display:flex;align-items:center;justify-content:space-around;margin-top:4px;padding:10px 12px 14px;background:#1b2126;border-radius:20px 20px 0 0;direction:ltr}
+.chat{flex:1;min-height:0;overflow:hidden;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+.pbar{display:flex;align-items:center;justify-content:space-around;margin-top:4px;padding:10px 12px 18px;background:#1b2126;border-radius:20px 20px 0 0;direction:ltr}
 .pbar span{width:32px;height:32px;border-radius:50%;background:#262e35;display:flex;align-items:center;justify-content:center}
 .pbar svg{width:16px;height:16px;fill:none;stroke:#cbd5e1;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .pbar .end{width:52px;border-radius:16px;background:#dc2626}.pbar .end svg{stroke:#fff}
@@ -130,7 +133,7 @@ footer a{color:#334155;font-weight:600}
 
 @media(min-width:900px){
  h1{font-size:3.4rem}.hgrid{grid-template-columns:1.1fr .9fr;padding-top:56px}
- .phone{width:320px;margin-bottom:48px}
+ .phone{width:276px}
  .cards{grid-template-columns:repeat(4,1fr)}.steps{grid-template-columns:repeat(3,1fr)}
  .faq{grid-template-columns:1fr 1fr}h2{font-size:2.25rem}
  .dgrid{grid-template-columns:1fr 1fr}
@@ -164,7 +167,7 @@ footer a{color:#334155;font-weight:600}
       </div>
       <p class="note" data-i18n="note">Free download</p>
     </div>
-    <div class="phone" aria-hidden="true">
+    <div class="phone" aria-hidden="true"><div class="pscr">
       <div class="ps"><span>13:45</span><span>▾ ▴ 86 %</span></div>
       <div class="ptop"><img src="icon-192.png" alt=""><span data-i18n="app_name">Live Call Captions</span></div>
       <div class="pst"><div><b data-i18n="ph_status"></b><span data-i18n="ph_sub"></span></div><div class="wave"><i style="height:6px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:9px"></i><i style="height:15px"></i><i style="height:7px"></i></div></div>
@@ -174,6 +177,7 @@ footer a{color:#334155;font-weight:600}
         <div class="b l"><small data-i18n="ph_s1"></small><span data-i18n="ph_b3"></span></div>
       </div>
       <div class="pbar"><span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M12 18h.01"/></svg></span><span><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15"/></svg></span><span class="end"><svg viewBox="0 0 24 24"><path d="M3 15c5-5 13-5 18 0l-2 3-4-2v-3a10 10 0 0 0-6 0v3l-4 2z"/></svg></span></div>
+      <div class="phome"></div></div><div class="pcam"></div>
     </div>
   </div>
 </div>
