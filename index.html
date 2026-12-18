@@ -56,21 +56,25 @@ h1{font-size:2.3rem;line-height:1.12;margin:16px 0 14px;letter-spacing:-.02em}
 .note{font-size:.85rem;color:#94a3b8}
 
 /* Telefon s ukázkou */
-.phone{color:#0f172a;width:300px;max-width:100%;height:520px;margin:0 auto -60px;background:#f4f6fb;border-radius:36px;border:8px solid #0b1220;box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden;display:flex;flex-direction:column;font-size:16px}
-.ps{display:flex;justify-content:space-between;font-size:10px;color:#475569;padding:8px 14px 2px;direction:ltr}
+.phone{position:relative;z-index:2;color:#e2e8f0;width:300px;max-width:100%;margin:0 auto 40px;background:#121619;border-radius:36px;border:8px solid #0b1220;box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden;display:flex;flex-direction:column;font-size:16px}
+.ps{display:flex;justify-content:space-between;font-size:10px;color:#94a3b8;padding:8px 14px 2px;direction:ltr}
 .ptop{display:flex;align-items:center;gap:8px;padding:6px 12px 8px;font-weight:700;font-size:14px}
 .ptop img{width:26px;height:26px;border-radius:8px}
-.pst{margin:0 12px;border-radius:14px;padding:10px 12px;color:#fff;background:linear-gradient(135deg,#2563eb,#1d4ed8);display:flex;align-items:center;gap:8px}
+.pst{margin:0 12px;border-radius:14px;padding:10px 12px;color:#fff;background:linear-gradient(135deg,#1e40af,#1e3a8a);display:flex;align-items:center;gap:8px}
 .pst b{font-size:13px;display:block}.pst span{font-size:11px;opacity:.9}
 .wave{margin-inline-start:auto;display:flex;gap:2px;align-items:center}.wave i{width:3px;border-radius:2px;background:#fff;animation:w 1.1s ease-in-out infinite}
 .wave i:nth-child(2){animation-delay:.15s}.wave i:nth-child(3){animation-delay:.3s}.wave i:nth-child(4){animation-delay:.45s}.wave i:nth-child(5){animation-delay:.6s}
 @keyframes w{50%{transform:scaleY(.4)}}
 @media (prefers-reduced-motion:reduce){.wave i{animation:none}}
 .chat{padding:12px;display:flex;flex-direction:column;gap:8px}
-.b{max-width:84%;padding:8px 11px;border-radius:15px;font-size:14px;line-height:19px;box-shadow:0 1px 2px rgba(0,0,0,.07)}
+.pbar{display:flex;align-items:center;justify-content:space-around;margin-top:4px;padding:10px 12px 14px;background:#1b2126;border-radius:20px 20px 0 0;direction:ltr}
+.pbar span{width:32px;height:32px;border-radius:50%;background:#262e35;display:flex;align-items:center;justify-content:center}
+.pbar svg{width:16px;height:16px;fill:none;stroke:#cbd5e1;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pbar .end{width:52px;border-radius:16px;background:#dc2626}.pbar .end svg{stroke:#fff}
+.b{max-width:84%;padding:8px 11px;border-radius:15px;font-size:14px;line-height:19px;box-shadow:0 1px 2px rgba(0,0,0,.3)}
 .b small{display:block;font-size:9px;font-weight:800;letter-spacing:.06em;margin-bottom:1px}
-.l{background:#fff;align-self:flex-start;border-end-start-radius:5px}.l small{color:#0284c7}
-.r{background:#dbeafe;align-self:flex-end;border-end-end-radius:5px}.r small{color:#1d4ed8}
+.l{background:#1b2126;align-self:flex-start;border-end-start-radius:5px}.l small,.l span{color:#64b5f6}
+.r{background:#1b2126;align-self:flex-end;border-end-end-radius:5px;border:1px solid rgba(255,213,79,.18)}.r small,.r span{color:#ffd54f}
 
 /* Sekce */
 section{padding:64px 0}
@@ -126,7 +130,7 @@ footer a{color:#334155;font-weight:600}
 
 @media(min-width:900px){
  h1{font-size:3.4rem}.hgrid{grid-template-columns:1.1fr .9fr;padding-top:56px}
- .phone{width:320px;height:560px;margin-bottom:-40px}
+ .phone{width:320px;margin-bottom:48px}
  .cards{grid-template-columns:repeat(4,1fr)}.steps{grid-template-columns:repeat(3,1fr)}
  .faq{grid-template-columns:1fr 1fr}h2{font-size:2.25rem}
  .dgrid{grid-template-columns:1fr 1fr}
@@ -169,6 +173,7 @@ footer a{color:#334155;font-weight:600}
         <div class="b r"><small data-i18n="ph_s2"></small><span data-i18n="ph_b2"></span></div>
         <div class="b l"><small data-i18n="ph_s1"></small><span data-i18n="ph_b3"></span></div>
       </div>
+      <div class="pbar"><span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M12 18h.01"/></svg></span><span><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15"/></svg></span><span class="end"><svg viewBox="0 0 24 24"><path d="M3 15c5-5 13-5 18 0l-2 3-4-2v-3a10 10 0 0 0-6 0v3l-4 2z"/></svg></span></div>
     </div>
   </div>
 </div>
