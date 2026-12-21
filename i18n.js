@@ -1,6 +1,9 @@
 /* Texty webu ve všech jazycích. Klíče odpovídají atributům data-i18n v index.html. */
 window.I18N = {
 en: {
+  soon_h: "Coming soon",
+  soon_p: "The app is being prepared for release. It will be available on Huawei AppGallery very soon.",
+  soon_ok: "OK",
   _name: "English",
   video_play: "Play video",
   title: "Live Call Captions – live captions for every phone call",
@@ -74,6 +77,9 @@ en: {
   contact: "Contact"
 },
 cs: {
+  soon_h: "Brzy vydáme",
+  soon_p: "Aplikace se připravuje k vydání. Brzy bude ke stažení v Huawei AppGallery.",
+  soon_ok: "OK",
   _name: "Čeština",
   video_play: "Přehrát video",
   title: "Live Call Captions – živé titulky pro každý telefonní hovor",
@@ -147,6 +153,9 @@ cs: {
   contact: "Kontakt"
 },
 zh: {
+  soon_h: "即将发布",
+  soon_p: "应用正在准备发布，很快即可在华为应用市场 AppGallery 下载。",
+  soon_ok: "好的",
   _name: "中文",
   video_play: "播放视频",
   title: "通话实时字幕 – 每一通电话的实时字幕",
@@ -220,6 +229,9 @@ zh: {
   contact: "联系我们"
 },
 es: {
+  soon_h: "Próximamente",
+  soon_p: "La aplicación se está preparando para su lanzamiento. Pronto estará disponible en Huawei AppGallery.",
+  soon_ok: "Aceptar",
   _name: "Español",
   video_play: "Ver vídeo",
   title: "Live Call Captions – subtítulos en directo para cada llamada",
@@ -293,6 +305,9 @@ es: {
   contact: "Contacto"
 },
 id: {
+  soon_h: "Segera hadir",
+  soon_p: "Aplikasi sedang dipersiapkan untuk dirilis. Segera tersedia di Huawei AppGallery.",
+  soon_ok: "OK",
   _name: "Bahasa Indonesia",
   video_play: "Putar video",
   title: "Live Call Captions – teks langsung untuk setiap panggilan telepon",
@@ -366,6 +381,9 @@ id: {
   contact: "Kontak"
 },
 ms: {
+  soon_h: "Akan datang",
+  soon_p: "Aplikasi sedang disediakan untuk dilancarkan. Ia akan tersedia di Huawei AppGallery tidak lama lagi.",
+  soon_ok: "OK",
   _name: "Bahasa Melayu",
   video_play: "Main video",
   title: "Live Call Captions – sari kata langsung untuk setiap panggilan telefon",
@@ -439,6 +457,9 @@ ms: {
   contact: "Hubungi"
 },
 ar: {
+  soon_h: "قريبًا",
+  soon_p: "يجري تجهيز التطبيق للإصدار. سيكون متاحًا قريبًا على Huawei AppGallery.",
+  soon_ok: "حسنًا",
   _name: "العربية",
   video_play: "تشغيل الفيديو",
   title: "Live Call Captions – ترجمة نصية مباشرة لكل مكالمة هاتفية",
@@ -512,6 +533,9 @@ ar: {
   contact: "تواصل معنا"
 },
 th: {
+  soon_h: "เร็ว ๆ นี้",
+  soon_p: "แอปกำลังเตรียมเปิดตัว จะพร้อมให้ดาวน์โหลดบน Huawei AppGallery เร็ว ๆ นี้",
+  soon_ok: "ตกลง",
   _name: "ไทย",
   video_play: "เล่นวิดีโอ",
   title: "Live Call Captions – คำบรรยายสดสำหรับทุกการโทร",
@@ -585,6 +609,9 @@ th: {
   contact: "ติดต่อ"
 },
 tr: {
+  soon_h: "Çok yakında",
+  soon_p: "Uygulama yayına hazırlanıyor. Çok yakında Huawei AppGallery'de olacak.",
+  soon_ok: "Tamam",
   _name: "Türkçe",
   video_play: "Videoyu oynat",
   title: "Live Call Captions – her telefon görüşmesi için canlı altyazı",

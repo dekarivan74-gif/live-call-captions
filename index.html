@@ -110,6 +110,10 @@ h2{font-size:1.75rem;line-height:1.2;margin:8px 0 22px;letter-spacing:-.01em}
 .video{position:relative;aspect-ratio:9/16;width:100%;max-width:320px;margin:0 auto;border-radius:14px;overflow:hidden;background:#000}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 dialog{max-width:96vw;max-height:94vh;margin:auto;padding:52px 16px 16px;border:0;border-radius:14px;background:#0f172a}
+#soon{max-width:min(92vw,420px);padding:28px 24px 22px;text-align:center;color:#fff}
+#soon h2{margin:0 0 10px;font-size:1.4rem}
+#soon p{margin:0 0 20px;color:#cbd5e1;line-height:1.5}
+#soon button{position:static;padding:10px 28px;background:#fff;color:#0f172a;border:0;font-weight:700}
 dialog::backdrop{background:rgba(15,23,42,.8)}
 dialog img{display:block;max-width:calc(96vw - 32px);max-height:calc(94vh - 72px);object-fit:contain}
 dialog button{position:absolute;top:10px;inset-inline-end:12px;padding:6px 12px;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:rgba(255,255,255,.12);color:#fff;font:inherit;cursor:pointer}
@@ -256,6 +260,7 @@ footer a{color:#334155;font-weight:600}
 </div>
 </main>
 
+<dialog id="soon" aria-labelledby="soon_h"><h2 id="soon_h" data-i18n="soon_h">Coming soon</h2><p data-i18n="soon_p"></p><button type="button" data-i18n="soon_ok">OK</button></dialog>
 <dialog id="zoom"><button type="button" data-i18n="close">Close</button><img alt=""></dialog>
 
 <script src="i18n.js"></script>
@@ -265,7 +270,17 @@ const APPGALLERY_URL = "https://appgallery.huawei.com/search/Live%20Call%20Capti
 const LANGS = ["en", "cs", "zh", "es", "id", "ms", "ar", "th", "tr"];
 const RTL = ["ar"];
 
-document.querySelectorAll(".appgallery").forEach(a => a.href = APPGALLERY_URL);
+// Dokud aplikace není vydaná, tlačítka ke stažení jen ukážou okénko „Brzy vydáme“ (nikam nepřesměrují).
+// Po vydání stačí přepnout na false.
+const COMING_SOON = true;
+const soon = document.getElementById("soon");
+document.querySelectorAll(".appgallery").forEach(a => {
+  if (!COMING_SOON) { a.href = APPGALLERY_URL; return; }
+  a.removeAttribute("target");
+  a.addEventListener("click", e => { e.preventDefault(); soon.showModal(); });
+});
+soon.querySelector("button").addEventListener("click", () => soon.close());
+soon.addEventListener("click", e => { if (e.target === soon) soon.close(); });
 
 const sel = document.getElementById("lang");
 LANGS.forEach(l => { const o = document.createElement("option"); o.value = l; o.textContent = I18N[l]._name; sel.appendChild(o); });
